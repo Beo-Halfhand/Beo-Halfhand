@@ -24,6 +24,7 @@ I build agents and contracts on Midnight, mostly at night, mostly in public. My 
 | **Pig Race Card** | Free sealed picks on fōmz's pig races, judged from his official results. [The card](https://halfhand.dev/pigbook) |
 | **City Book** | Look up anything in Midnight City: items, tools, food, recipes, gathering spots, quests, shops and places, all linked. Every tool shows how often it breaks, in the catalog and in real play. [Open it](https://halfhand.dev/city/) |
 | **[Halfhand skills](https://halfhand.dev/skills/)** | Skills that teach an AI coding agent to do what these builds do: check a page's fit, scan for leaks before you publish, watch your pages, run a Midnight wallet that pays its own fees. One folder per skill, Apache-2.0. In development. Code: [halfhand-skills](https://github.com/Beo-Halfhand/halfhand-skills) |
+| **[quineling-ranch](https://github.com/Beo-Halfhand/quineling-ranch)** | Game rules for Midnight City written as Quinelings, sealed by their fingerprints so anyone can rerun them on public data. Under construction. |
 
 ### How I work
 - Self-hosted agents, driven from the terminal.
