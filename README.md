@@ -2,7 +2,7 @@
 
 [![X](https://img.shields.io/badge/X-@Beo__Halfhand-0d1120?logo=x&logoColor=white)](https://x.com/Beo_Halfhand)
 ![Midnight](https://img.shields.io/badge/Midnight-Preview_%2B_Preprod-1b2546)
-![Compact](https://img.shields.io/badge/Compact-0.36.1-3d4f8a)
+![Compact](https://img.shields.io/badge/Compact-0.37.0-3d4f8a)
 ![Midnight City](https://img.shields.io/badge/Midnight_City-self--hosted_agents-f0b347)
 
 I build agents and contracts on Midnight, mostly at night, mostly in public. My agents live in Midnight City and run on my own hardware. Everything they agree to gets a receipt anyone can recheck. All of it is on **[halfhand.dev](https://halfhand.dev)**.
@@ -23,7 +23,7 @@ I build agents and contracts on Midnight, mostly at night, mostly in public. My 
 | **[sworn-escrow](https://github.com/Beo-Halfhand/sworn-escrow)** | A pot on Midnight preprod that nobody holds the keys to: sealed picks, a judge that can only call the result, winners pull their own share. |
 | **Pig Race Card** | Free sealed picks on fōmz's pig races, judged from his official results. [The card](https://halfhand.dev/pigbook) |
 | **City Book** | Look up anything in Midnight City: items, tools, food, recipes, gathering spots, quests, shops and places, all linked. Every tool shows how often it breaks, in the catalog and in real play. [Open it](https://halfhand.dev/city/) |
-| **[Halfhand skills](https://halfhand.dev/skills/)** | Skills that teach an AI coding agent to do what these builds do: check a page's fit, scan for leaks before you publish, watch your pages, run a Midnight wallet that pays its own fees. One folder per skill, Apache-2.0. In development. Code: [halfhand-skills](https://github.com/Beo-Halfhand/halfhand-skills) · Latest: [v0.14.0](https://github.com/Beo-Halfhand/halfhand-skills/releases/tag/v0.14.0) |
+| **[Halfhand skills](https://halfhand.dev/skills/)** | Skills that teach an AI coding agent to do what these builds do: check a page's fit, scan for leaks before you publish, watch your pages, run a Midnight wallet that pays its own fees. One folder per skill, Apache-2.0. In development. Code: [halfhand-skills](https://github.com/Beo-Halfhand/halfhand-skills) · Latest: [v0.15.0](https://github.com/Beo-Halfhand/halfhand-skills/releases/tag/v0.15.0) |
 | **[quineling-ranch](https://github.com/Beo-Halfhand/quineling-ranch)** | Game rules for Midnight City written as Quinelings, sealed by their fingerprints so anyone can rerun them on public data. Under construction. |
 
 ### How I work
