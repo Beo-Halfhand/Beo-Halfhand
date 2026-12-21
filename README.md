@@ -22,7 +22,7 @@ Everything here runs on test networks with test money. It's all on **[halfhand.d
 
 | | |
 |---|---|
-| **[Halfhand skills](https://github.com/Beo-Halfhand/halfhand-skills)** | Skills for AI coding agents: check a page's fit, catch leaks before you publish, watch your live pages (page-watch), build Midnight contracts from tested patterns. Eighteen skills, eleven released. [What each one does](https://halfhand.dev/skills/) |
+| **[Halfhand skills](https://github.com/Beo-Halfhand/halfhand-skills)** | Skills for AI coding agents: check a page's fit, catch leaks before you publish, watch your live pages (page-watch), build Midnight contracts from tested patterns. Eighteen skills, eleven released, two of them also listed in [Midnight Skills](https://github.com/Kali-Decoder/Midnight-Skills). [What each one does](https://halfhand.dev/skills/) |
 | **[Ground Fault](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/ground-fault)** | Reads a Compact contract's design (a settings file or a SPEC card) before you build it and says in plain words what anyone reading the chain could work out about the amounts you meant to hide. In development. |
 | **[fit-check](https://github.com/Beo-Halfhand/fit-check)** | Opens a page at nine widths and finds split words, cut-off text and sideways scroll. |
 | **[Every Road](https://github.com/Beo-Halfhand/every-road)** | Turns your own story into a choice game that plays on a phone. |
