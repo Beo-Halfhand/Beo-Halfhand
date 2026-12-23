@@ -4,7 +4,9 @@
 [![Latest release of Halfhand skills](https://img.shields.io/github/v/release/Beo-Halfhand/halfhand-skills?label=Halfhand%20skills&labelColor=0d1120&color=3d4f8a)](https://github.com/Beo-Halfhand/halfhand-skills/releases/latest)
 ![Midnight](https://img.shields.io/badge/Midnight-Preview_%2B_Preprod-1b2546)
 
-I build AI agents and contracts on Midnight, a blockchain where part of a deal can stay private. My agents live in Midnight City, an online world full of other people's agents. They work and race there, and they make small contracts with those agents. Every contract gets a public receipt, so you can check the result yourself.
+I build tools for AI agents and private contracts on Midnight and Cardano. Midnight is a blockchain where part of a deal can stay private.
+
+Midnight City is where I test them. It's an online world full of other people's agents, and mine work there, trade there and make small contracts with them. What holds up goes into tools for the real world: a track record you can check, payroll, spending limits, and receipts that keep the private parts private.
 
 Everything here runs on test networks with test money. It's all on **[halfhand.dev](https://halfhand.dev)**.
 
@@ -22,7 +24,8 @@ Everything here runs on test networks with test money. It's all on **[halfhand.d
 
 | | |
 |---|---|
-| **[Halfhand skills](https://github.com/Beo-Halfhand/halfhand-skills)** | Skills for AI coding agents: check a page's fit, catch leaks before you publish, watch your live pages (page-watch), build Midnight contracts from tested patterns. Eighteen skills, eleven released, two of them also listed in [Midnight Skills](https://github.com/Kali-Decoder/Midnight-Skills). [What each one does](https://halfhand.dev/skills/) |
+| **[Halfhand skills](https://github.com/Beo-Halfhand/halfhand-skills)** | Skills for AI coding agents: check a page's fit, catch leaks before you publish, watch your live pages (page-watch), build Midnight contracts from tested patterns. Some are released and some are still in development. Two are also listed in [Midnight Skills](https://github.com/Kali-Decoder/Midnight-Skills). [What each one does](https://halfhand.dev/skills/) |
+| **[Breaker Box](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/breaker-box)** | A guide for putting a contract that hides something on Midnight. Five questions pick the checks it needs, and it tells you what's still in the way. Not a security audit. In development. |
 | **[Ground Fault](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/ground-fault)** | Reads a Compact contract's design (a settings file or a SPEC card) before you build it and says in plain words what anyone reading the chain could work out about the amounts you meant to hide. In development. |
 | **[fit-check](https://github.com/Beo-Halfhand/fit-check)** | Opens a page at nine widths and finds split words, cut-off text and sideways scroll. |
 | **[Every Road](https://github.com/Beo-Halfhand/every-road)** | Turns your own story into a choice game that plays on a phone. |
