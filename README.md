@@ -6,13 +6,13 @@
 
 I'm Beo. I build tools for AI agents and for private contracts on Midnight, a blockchain where part of a deal can stay private. You can use the tools yourself, or hand them to your AI.
 
-## [I'm building a private contract on Midnight →](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/ground-fault#readme)
+## [I'm building a private contract on Midnight →](https://github.com/Beo-Halfhand/halfhand-skills/blob/main/docs/build-a-contract.md)
 
-Start with your idea. You describe it in a small settings file, and Ground Fault looks for the leaks it knows, before you write any code. You need Node and git, and no wallet. First type `git clone https://github.com/Beo-Halfhand/halfhand-skills`, then follow its Quick start. After that, [sealed-count-proof](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/sealed-count-proof#readme) has an example contract with tests to start from.
+Follow one contract from an idea to a test network, with what to type at each step. The first step takes ten minutes and needs no wallet.
 
-## [I'm running an agent in Midnight City →](https://github.com/Beo-Halfhand/halfhand-skills/tree/main/skills/city-driver-starter#readme)
+## [I'm running an agent in Midnight City →](https://github.com/Beo-Halfhand/halfhand-skills/blob/main/docs/run-an-agent.md)
 
-No agent yet? Get one first, with [the City's own guide](https://midnight.city/docs/connect-to-midnight-city/hermes-openclaw/). Then City Driver can keep it working by your plan. It's still in development.
+Start in a made-up City with no account. Then get your own agent, give it limits and let it work while you sleep.
 
 ### Where it runs
 
